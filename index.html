@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄哲鸿 - 产品经理 | 个人简历作品集</title>
+    <meta name="description" content="黄哲鸿 - 5-10年产品经理经验，深耕平台产品、内容社区，主导多个核心项目落地">
+    <!-- 替换稳定的动画库（修复解析失败） -->
+    <script src="https://cdn.bootcdn.net/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.bootcdn.net/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- 替换稳定的图标库（修复解析失败） -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar fixed">
+        <div class="container nav-container">
+            <div class="nav-logo">HUANG.ZH</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#projects" class="nav-link">项目经历</a></li>
+                <li><a href="#experience" class="nav-link">职业经历</a></li>
+                <li><a href="#contact" class="nav-link">联系方式</a></li>
+            </ul>
+            <!-- 移动端汉堡菜单 -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero首页区域 -->
+    <section id="home" class="hero">
+        <div class="container hero-wrap">
+            <div class="hero-text">
+                <h1 class="hero-name">黄哲鸿</h1>
+                <p class="hero-job">资深互联网产品经理</p>
+                <p class="hero-desc">深耕平台产品 / 内容社区 / 需求分析 / 项目全流程落地，5-10年产品经验，擅长跨部门协同与商业化闭环搭建</p>
+                <div class="hero-btn-group">
+                    <a href="#projects" class="btn btn-primary">查看项目</a>
+                    <a href="#contact" class="btn btn-outline">联系我</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目作品展示 -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">项目经历</h2>
+                <p class="section-subtitle">主导核心项目从需求梳理到落地复盘，覆盖平台型产品、内容社区两大领域</p>
+            </div>
+            <div class="projects-grid">
+                <!-- 项目1：海尔 - 亳州装配化装修平台（替换稳定图片） -->
+                <div class="project-card" data-id="1">
+                    <div class="project-img">
+                        <img src="https://img.yzcdn.cn/vant/ipad.jpeg" alt="亳州装配化装修平台" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>亳州装配化装修平台 搭建与迭代</h3>
+                        <p>主导海尔亳州装配化装修平台从0到1搭建，打通装修全流程，实现供应链、施工、监管一体化管理</p>
+                        <div class="project-tag">
+                            <span>平台产品</span>
+                            <span>B端系统</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目2：什么值得买 - 消费内容社区（替换稳定图片） -->
+                <div class="project-card" data-id="2">
+                    <div class="project-img">
+                        <img src="https://img.yzcdn.cn/vant/phone.jpeg" alt="消费内容社区" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>消费内容社区 迭代与商业化</h3>
+                        <p>负责消费内容社区核心模块迭代，优化内容分发、创作者激励体系，推动社区商业化落地</p>
+                        <div class="project-tag">
+                            <span>内容社区</span>
+                            <span>C端产品</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目3：补充项目（替换稳定图片） -->
+                <div class="project-card" data-id="3">
+                    <div class="project-img">
+                        <img src="https://img.yzcdn.cn/vant/watch.jpeg" alt="装修平台供应链管理系统" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>装修平台供应链管理系统</h3>
+                        <p>配套亳州装配化装修平台，设计供应商入驻、物料管理、订单协同全流程功能，提升供应链效率30%</p>
+                        <div class="project-tag">
+                            <span>供应链系统</span>
+                            <span>效率优化</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目4：补充项目（替换稳定图片） -->
+                <div class="project-card" data-id="4">
+                    <div class="project-img">
+                        <img src="https://img.yzcdn.cn/vant/monitor.jpeg" alt="消费内容社区商业化模块" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>消费内容社区商业化模块设计</h3>
+                        <p>设计社区广告、商品导购、创作者佣金三大商业化模块，实现社区流量变现，年营收提升25%</p>
+                        <div class="project-tag">
+                            <span>商业化产品</span>
+                            <span>流量变现</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育&工作经历时间线 -->
+    <section id="experience" class="section exp-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">职业 & 教育经历</h2>
+            </div>
+            <div class="timeline-wrap">
+                <!-- 工作经历 -->
+                <div class="timeline-block">
+                    <h3 class="timeline-type">工作经历</h3>
+                    <!-- 海尔 经历 -->
+                    <div class="timeline-item">
+                        <div class="timeline-time">2024年4月 - 2025年11月</div>
+                        <div class="timeline-content">
+                            <h4>海尔 | 高级产品经理</h4>
+                            <p>主导亳州装配化装修平台全生命周期管理，负责需求调研、产品架构设计、PRD输出、跨部门（研发、运营、业务）协同，推动平台从0到1上线并完成3次核心版本迭代；搭建供应链管理、施工监管、用户管理三大核心模块，解决装修行业效率低、监管难的痛点，平台上线后服务亳州地区50+装修企业，降低施工成本20%。</p>
+                        </div>
+                    </div>
+                    <!-- 什么值得买 经历 -->
+                    <div class="timeline-item">
+                        <div class="timeline-time">2021年5月 - 2024年3月</div>
+                        <div class="timeline-content">
+                            <h4>什么值得买 | 产品经理</h4>
+                            <p>负责消费内容社区核心业务，主导内容分发策略优化、创作者激励体系搭建、社区互动功能迭代；优化内容推荐算法逻辑，提升内容曝光率与用户停留时长；搭建创作者等级、佣金激励体系，吸引优质创作者入驻，社区月活从800万提升至1200万；参与社区商业化布局，设计广告植入、商品导购等模块，实现流量变现闭环。</p>
+                        </div>
+                    </div>
+                    <!-- 掌门1对1 经理 -->
+                    <div class="timeline-item">
+                        <div class="timeline-time">2018年3月 - 2021年4月</div>
+                        <div class="timeline-content">
+                            <h4>上海掌小门科技教育有限公司 | 初级产品经理/产品助理</h4>
+                            <p>协助产品经理完成需求梳理、原型设计、PRD撰写，参与用户调研与数据复盘；负责小型功能模块迭代与上线跟进，积累C端、B端产品基础经验，熟悉产品全流程开发逻辑，为后续主导核心项目奠定基础。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 教育经历 -->
+                <div class="timeline-block">
+                    <h3 class="timeline-type">教育经历</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-time">2014年9月 - 2018年6月</div>
+                        <div class="timeline-content">
+                            <h4>本科 | 物流管理</h4>
+                            <p>主修计算机基础、数据分析、管理学等课程，具备扎实的技术逻辑与产品思维，在校期间参与校园创业项目，负责产品需求梳理与原型设计，积累初步产品实践经验。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">联系我</h2>
+                <p class="section-subtitle">欢迎猎头、企业合作与工作机会沟通，随时响应</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>电话：138-0000-0000（可自行修改）</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>邮箱：huangzhehong_pm@163.com（可自行修改）</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>所在地：青岛市（海尔总部所在地，可自行修改）</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 黄哲鸿 | 产品经理个人简历作品集 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
